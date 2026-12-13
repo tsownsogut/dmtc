@@ -1,6 +1,6 @@
 """
 =====================================================================================
- OPEN BANKING AI  ·  Trợ lý tài chính cá nhân kết nối đa ngân hàng  (DEMO v1.0)
+ LOOM  ·  Trợ lý tài chính cá nhân kết nối đa ngân hàng  (DEMO v1.0)
 =====================================================================================
  Cài đặt thư viện (requirements):
 
@@ -43,7 +43,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 
 st.set_page_config(
-    page_title="Open Banking AI · Demo",
+    page_title="Loom · Demo",
     page_icon="🏦",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -937,7 +937,7 @@ def render_ekyc_page(api: MockOpenBankingAPI) -> None:
     with left:
         st.markdown(H("""
         <div class="hero">
-          <div class="hero-eyebrow">OPEN BANKING · AI FINANCIAL COPILOT</div>
+          <div class="hero-eyebrow">LOOM · AI FINANCIAL COPILOT</div>
           <div class="hero-title">Một ứng dụng.<br><span class="grad">Mọi ngân hàng.</span></div>
           <div class="hero-sub">Kết nối an toàn qua Open API chuẩn OAuth 2.0. AI tự phân loại chi tiêu, dự báo dòng tiền
           và gợi ý chuyển tiền sang ngân hàng có lãi suất tốt hơn - chỉ giữa các ngân hàng bạn đã liên kết.</div>
@@ -1083,7 +1083,7 @@ def render_api_logs() -> None:
 def render_sidebar() -> None:
     with st.sidebar:
         st.markdown(H("""<div class="brand"><div class="brand-logo">🏦</div><div>
-            <div class="brand-name">Open Banking <span class="grad">AI</span></div>
+            <div class="brand-name"><span class="grad">Loom</span></div>
             <div class="brand-tag">MULTI-BANK FINANCIAL COPILOT</div></div></div>"""), unsafe_allow_html=True)
 
         if ss.ekyc_verified:  # Avatar người dùng
